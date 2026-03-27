@@ -1,0 +1,67 @@
+[
+  {
+    "episode": 1,
+    "total_reward": "38.561207",
+    "best_accuracy": 0.9499,
+    "real_evals": 20,
+    "surrogate_evals": 0,
+    "best_hps": {
+      "lr": "0.0019904887",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9499
+    }
+  },
+  {
+    "episode": 2,
+    "total_reward": "42.02473",
+    "best_accuracy": 0.9542,
+    "real_evals": 40,
+    "surrogate_evals": 0,
+    "best_hps": {
+      "lr": "0.01",
+      "batch_size": 128,
+      "optimizer": "adam",
+      "accuracy": 0.9542
+    }
+  },
+  {
+    "episode": 3,
+    "total_reward": "42.195786",
+    "best_accuracy": 0.9542,
+    "real_evals": 60,
+    "surrogate_evals": 0,
+    "best_hps": {
+      "lr": "0.01",
+      "batch_size": 128,
+      "optimizer": "adam",
+      "accuracy": 0.9542
+    }
+  },
+  {
+    "episode": 4,
+    "total_reward": "42.693634",
+    "best_accuracy": 0.9573,
+    "real_evals": 80,
+    "surrogate_evals": 0,
+    "best_hps": {
+      "lr": "0.0049066404",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9573
+    }
+  },
+  {
+    "episode": 5,
+    "total_reward": "42.73841",
+    "best_accuracy": 0.9573,
+    "real_evals": 100,
+    "surrogate_evals": 0,
+    "best_hps": {
+      "lr": "0.0049066404",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9573
+    }
+  }
+]

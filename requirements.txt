@@ -1,0 +1,8 @@
+torch
+torchvision
+gymnasium
+stable-baselines3
+scikit-learn
+matplotlib
+numpy
+optuna
