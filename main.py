@@ -92,7 +92,7 @@ def main():
         )
 
     # --- Generate plots ---
-    if args.mode == "full" and (rl_results or baseline_results):
+    if args.mode == "full" and (rl_results is not None or baseline_results):
         print("=" * 60)
         print("  PHASE: Generating Comparison Plots")
         print("=" * 60)

@@ -229,7 +229,18 @@ def plot_results(
     fig, ax = plt.subplots(figsize=(10, 6))
 
     # RL results
-    if rl_results and "episode_accuracies" in rl_results:
+    if rl_results and "episode_data" in rl_results:
+        best_so_far = []
+        x_rl = []
+        current_best = 0.0
+        for ep_data in rl_results["episode_data"]:
+            current_best = max(current_best, ep_data["best_accuracy"])
+            best_so_far.append(current_best)
+            x_rl.append(ep_data["real_evals"])
+        
+        ax.plot(x_rl, best_so_far, "o-", linewidth=2, markersize=4,
+                label=f"PPO (ours) — {rl_results.get('best_accuracy', 0):.4f}")
+    elif rl_results and "episode_accuracies" in rl_results:
         ep_accs = rl_results["episode_accuracies"]
         best_so_far = []
         current_best = 0.0

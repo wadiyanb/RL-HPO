@@ -41,6 +41,9 @@ class SurrogateModel:
             [log10_lr, batch_size_norm, is_adam, is_sgd, is_rmsprop]
         """
         log_lr = np.log10(lr)
+        # Normalize log_lr to [0, 1] based on env.py limits
+        log_lr_norm = (log_lr - (-5.0)) / (-2.0 - (-5.0))
+        log_lr_norm = np.clip(log_lr_norm, 0.0, 1.0)
 
         # Normalize batch size: map {32, 64, 128} → approx [0, 1]
         bs_map = {32: 0.0, 64: 0.5, 128: 1.0}
@@ -54,7 +57,7 @@ class SurrogateModel:
             1.0 if opt_lower == "rmsprop" else 0.0,
         ]
 
-        return np.array([log_lr, batch_norm] + one_hot, dtype=np.float32)
+        return np.array([log_lr_norm, batch_norm] + one_hot, dtype=np.float32)
 
     # ------------------------------------------------------------------
     # Data management

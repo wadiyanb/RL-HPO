@@ -1,67 +1,1302 @@
 [
   {
     "episode": 1,
-    "total_reward": "38.561207",
-    "best_accuracy": 0.9499,
+    "total_reward": "56.56287",
+    "best_accuracy": 0.9808333333333333,
     "real_evals": 20,
     "surrogate_evals": 0,
     "best_hps": {
-      "lr": "0.0019904887",
+      "lr": "0.0009318414",
       "batch_size": 32,
-      "optimizer": "adam",
-      "accuracy": 0.9499
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
     }
   },
   {
     "episode": 2,
-    "total_reward": "42.02473",
-    "best_accuracy": 0.9542,
-    "real_evals": 40,
-    "surrogate_evals": 0,
+    "total_reward": "66.15132",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 32,
+    "surrogate_evals": 8,
     "best_hps": {
-      "lr": "0.01",
-      "batch_size": 128,
-      "optimizer": "adam",
-      "accuracy": 0.9542
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
     }
   },
   {
     "episode": 3,
-    "total_reward": "42.195786",
-    "best_accuracy": 0.9542,
-    "real_evals": 60,
-    "surrogate_evals": 0,
+    "total_reward": "66.15271",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 44,
+    "surrogate_evals": 16,
     "best_hps": {
-      "lr": "0.01",
-      "batch_size": 128,
-      "optimizer": "adam",
-      "accuracy": 0.9542
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
     }
   },
   {
     "episode": 4,
-    "total_reward": "42.693634",
-    "best_accuracy": 0.9573,
-    "real_evals": 80,
-    "surrogate_evals": 0,
+    "total_reward": "69.49222",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 53,
+    "surrogate_evals": 27,
     "best_hps": {
-      "lr": "0.0049066404",
+      "lr": "0.0009318414",
       "batch_size": 32,
-      "optimizer": "adam",
-      "accuracy": 0.9573
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
     }
   },
   {
     "episode": 5,
-    "total_reward": "42.73841",
-    "best_accuracy": 0.9573,
-    "real_evals": 100,
-    "surrogate_evals": 0,
+    "total_reward": "73.39107",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 59,
+    "surrogate_evals": 41,
     "best_hps": {
-      "lr": "0.0049066404",
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
+    }
+  },
+  {
+    "episode": 6,
+    "total_reward": "70.68689",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 65,
+    "surrogate_evals": 55,
+    "best_hps": {
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
+    }
+  },
+  {
+    "episode": 7,
+    "total_reward": "67.561806",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 71,
+    "surrogate_evals": 69,
+    "best_hps": {
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
+    }
+  },
+  {
+    "episode": 8,
+    "total_reward": "67.53187",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 77,
+    "surrogate_evals": 83,
+    "best_hps": {
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
+    }
+  },
+  {
+    "episode": 9,
+    "total_reward": "67.26329",
+    "best_accuracy": 0.9808333333333333,
+    "real_evals": 83,
+    "surrogate_evals": 97,
+    "best_hps": {
+      "lr": "0.0009318414",
+      "batch_size": 32,
+      "optimizer": "rmsprop",
+      "accuracy": 0.9808333333333333
+    }
+  },
+  {
+    "episode": 10,
+    "total_reward": "66.96838",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 89,
+    "surrogate_evals": 111,
+    "best_hps": {
+      "lr": "0.0026489936",
       "batch_size": 32,
       "optimizer": "adam",
-      "accuracy": 0.9573
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 11,
+    "total_reward": "66.54669",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 95,
+    "surrogate_evals": 125,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 12,
+    "total_reward": "66.98997",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 101,
+    "surrogate_evals": 139,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 13,
+    "total_reward": "66.32886",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 107,
+    "surrogate_evals": 153,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 14,
+    "total_reward": "63.501232",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 113,
+    "surrogate_evals": 167,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 15,
+    "total_reward": "60.69051",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 119,
+    "surrogate_evals": 181,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 16,
+    "total_reward": "60.35251",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 125,
+    "surrogate_evals": 195,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 17,
+    "total_reward": "53.101555",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 131,
+    "surrogate_evals": 209,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 18,
+    "total_reward": "52.463833",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 137,
+    "surrogate_evals": 223,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 19,
+    "total_reward": "53.55999",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 143,
+    "surrogate_evals": 237,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 20,
+    "total_reward": "55.83248",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 149,
+    "surrogate_evals": 251,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 21,
+    "total_reward": "57.50366",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 155,
+    "surrogate_evals": 265,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 22,
+    "total_reward": "60.7302",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 161,
+    "surrogate_evals": 279,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 23,
+    "total_reward": "66.848785",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 167,
+    "surrogate_evals": 293,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 24,
+    "total_reward": "63.110863",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 173,
+    "surrogate_evals": 307,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 25,
+    "total_reward": "65.63481",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 179,
+    "surrogate_evals": 321,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 26,
+    "total_reward": "65.83417",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 185,
+    "surrogate_evals": 335,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 27,
+    "total_reward": "66.20001",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 191,
+    "surrogate_evals": 349,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 28,
+    "total_reward": "69.28101",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 197,
+    "surrogate_evals": 363,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 29,
+    "total_reward": "72.368576",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 203,
+    "surrogate_evals": 377,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 30,
+    "total_reward": "72.222084",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 209,
+    "surrogate_evals": 391,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 31,
+    "total_reward": "72.21933",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 215,
+    "surrogate_evals": 405,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 32,
+    "total_reward": "72.43869",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 221,
+    "surrogate_evals": 419,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 33,
+    "total_reward": "72.39112",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 227,
+    "surrogate_evals": 433,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 34,
+    "total_reward": "72.29889",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 233,
+    "surrogate_evals": 447,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 35,
+    "total_reward": "72.32207",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 239,
+    "surrogate_evals": 461,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 36,
+    "total_reward": "72.4315",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 245,
+    "surrogate_evals": 475,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 37,
+    "total_reward": "73.14805",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 251,
+    "surrogate_evals": 489,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 38,
+    "total_reward": "73.570946",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 257,
+    "surrogate_evals": 503,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 39,
+    "total_reward": "73.81938",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 263,
+    "surrogate_evals": 517,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 40,
+    "total_reward": "73.76299",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 269,
+    "surrogate_evals": 531,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 41,
+    "total_reward": "73.80546",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 275,
+    "surrogate_evals": 545,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 42,
+    "total_reward": "73.35616",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 281,
+    "surrogate_evals": 559,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 43,
+    "total_reward": "73.54643",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 287,
+    "surrogate_evals": 573,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 44,
+    "total_reward": "73.901474",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 293,
+    "surrogate_evals": 587,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 45,
+    "total_reward": "73.88192",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 299,
+    "surrogate_evals": 601,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 46,
+    "total_reward": "73.89938",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 305,
+    "surrogate_evals": 615,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 47,
+    "total_reward": "74.03283",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 311,
+    "surrogate_evals": 629,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 48,
+    "total_reward": "74.25994",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 317,
+    "surrogate_evals": 643,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 49,
+    "total_reward": "74.288376",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 323,
+    "surrogate_evals": 657,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 50,
+    "total_reward": "74.26949",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 329,
+    "surrogate_evals": 671,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 51,
+    "total_reward": "74.13592",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 335,
+    "surrogate_evals": 685,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 52,
+    "total_reward": "73.00696",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 341,
+    "surrogate_evals": 699,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 53,
+    "total_reward": "74.164536",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 347,
+    "surrogate_evals": 713,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 54,
+    "total_reward": "74.10631",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 353,
+    "surrogate_evals": 727,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 55,
+    "total_reward": "74.48955",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 359,
+    "surrogate_evals": 741,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 56,
+    "total_reward": "74.6757",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 365,
+    "surrogate_evals": 755,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 57,
+    "total_reward": "74.426865",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 371,
+    "surrogate_evals": 769,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 58,
+    "total_reward": "74.44612",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 377,
+    "surrogate_evals": 783,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 59,
+    "total_reward": "74.549446",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 383,
+    "surrogate_evals": 797,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 60,
+    "total_reward": "74.56716",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 389,
+    "surrogate_evals": 811,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 61,
+    "total_reward": "73.917",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 395,
+    "surrogate_evals": 825,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 62,
+    "total_reward": "74.01541",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 401,
+    "surrogate_evals": 839,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 63,
+    "total_reward": "74.45749",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 407,
+    "surrogate_evals": 853,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 64,
+    "total_reward": "74.441505",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 413,
+    "surrogate_evals": 867,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 65,
+    "total_reward": "74.36596",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 419,
+    "surrogate_evals": 881,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 66,
+    "total_reward": "74.36477",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 425,
+    "surrogate_evals": 895,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 67,
+    "total_reward": "74.409195",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 431,
+    "surrogate_evals": 909,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 68,
+    "total_reward": "74.63279",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 437,
+    "surrogate_evals": 923,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 69,
+    "total_reward": "74.79176",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 443,
+    "surrogate_evals": 937,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 70,
+    "total_reward": "75.00574",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 449,
+    "surrogate_evals": 951,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 71,
+    "total_reward": "71.96986",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 455,
+    "surrogate_evals": 965,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 72,
+    "total_reward": "75.34579",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 461,
+    "surrogate_evals": 979,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 73,
+    "total_reward": "75.37317",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 467,
+    "surrogate_evals": 993,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 74,
+    "total_reward": "75.3928",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 473,
+    "surrogate_evals": 1007,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 75,
+    "total_reward": "75.334145",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 479,
+    "surrogate_evals": 1021,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 76,
+    "total_reward": "75.45673",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 485,
+    "surrogate_evals": 1035,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 77,
+    "total_reward": "75.26131",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 491,
+    "surrogate_evals": 1049,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 78,
+    "total_reward": "75.39219",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 497,
+    "surrogate_evals": 1063,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 79,
+    "total_reward": "75.41633",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 503,
+    "surrogate_evals": 1077,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 80,
+    "total_reward": "75.068954",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 509,
+    "surrogate_evals": 1091,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 81,
+    "total_reward": "75.33096",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 515,
+    "surrogate_evals": 1105,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 82,
+    "total_reward": "75.26306",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 521,
+    "surrogate_evals": 1119,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 83,
+    "total_reward": "74.60384",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 527,
+    "surrogate_evals": 1133,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 84,
+    "total_reward": "74.88436",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 533,
+    "surrogate_evals": 1147,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 85,
+    "total_reward": "74.65491",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 539,
+    "surrogate_evals": 1161,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 86,
+    "total_reward": "74.5978",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 545,
+    "surrogate_evals": 1175,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 87,
+    "total_reward": "74.853195",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 551,
+    "surrogate_evals": 1189,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 88,
+    "total_reward": "75.02279",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 557,
+    "surrogate_evals": 1203,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 89,
+    "total_reward": "75.0887",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 563,
+    "surrogate_evals": 1217,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 90,
+    "total_reward": "75.106636",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 569,
+    "surrogate_evals": 1231,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 91,
+    "total_reward": "75.38719",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 575,
+    "surrogate_evals": 1245,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 92,
+    "total_reward": "75.53403",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 581,
+    "surrogate_evals": 1259,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 93,
+    "total_reward": "75.58919",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 587,
+    "surrogate_evals": 1273,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 94,
+    "total_reward": "75.397964",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 593,
+    "surrogate_evals": 1287,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 95,
+    "total_reward": "75.51478",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 599,
+    "surrogate_evals": 1301,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 96,
+    "total_reward": "75.55085",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 605,
+    "surrogate_evals": 1315,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 97,
+    "total_reward": "75.41478",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 611,
+    "surrogate_evals": 1329,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 98,
+    "total_reward": "75.53067",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 617,
+    "surrogate_evals": 1343,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 99,
+    "total_reward": "75.48848",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 623,
+    "surrogate_evals": 1357,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    }
+  },
+  {
+    "episode": 100,
+    "total_reward": "75.30628",
+    "best_accuracy": 0.9845833333333334,
+    "real_evals": 629,
+    "surrogate_evals": 1371,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
     }
   }
 ]

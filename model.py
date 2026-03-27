@@ -62,19 +62,22 @@ def _get_datasets(data_fraction: float = 0.2, seed: int = 42):
     full_train = datasets.MNIST(
         root="./data", train=True, download=True, transform=transform
     )
-    full_test = datasets.MNIST(
-        root="./data", train=False, download=True, transform=transform
-    )
 
     # Use a fraction of the training data for speed
     rng = np.random.RandomState(seed)
     n = len(full_train)
-    indices = rng.choice(n, size=int(n * data_fraction), replace=False)
-    train_subset = Subset(full_train, indices)
+    all_indices = rng.choice(n, size=int(n * data_fraction), replace=False)
+    
+    # 80/20 train/val split
+    split_idx = int(0.8 * len(all_indices))
+    train_indices = all_indices[:split_idx]
+    val_indices = all_indices[split_idx:]
+    
+    train_subset = Subset(full_train, train_indices)
+    val_subset = Subset(full_train, val_indices)
 
-    # Use full test set for evaluation (it's small)
-    _data_cache[key] = (train_subset, full_test)
-    return train_subset, full_test
+    _data_cache[key] = (train_subset, val_subset)
+    return train_subset, val_subset
 
 
 # ---------------------------------------------------------------------------
@@ -112,6 +115,8 @@ def train_and_evaluate(
     # Seed everything
     torch.manual_seed(seed)
     np.random.seed(seed)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 

@@ -129,12 +129,18 @@ def train_ppo(
     torch.manual_seed(seed)
     np.random.seed(seed)
 
+    from stable_baselines3.common.env_util import make_vec_env
+
     # Create environment
-    env = HyperparamEnv(
-        use_surrogate=use_surrogate,
-        max_steps=20,
-        num_epochs=num_epochs,
-        data_fraction=data_fraction,
+    env = make_vec_env(
+        lambda: HyperparamEnv(
+            use_surrogate=use_surrogate,
+            max_steps=20,
+            num_epochs=num_epochs,
+            data_fraction=data_fraction,
+            seed=seed,
+        ),
+        n_envs=1,
         seed=seed,
     )
 
@@ -156,7 +162,7 @@ def train_ppo(
         gae_lambda=0.95,
         verbose=0,
         seed=seed,
-        device="cpu",          # MlpPolicy runs faster on CPU
+        device="cuda" if torch.cuda.is_available() else "cpu",
     )
 
     if verbose:
@@ -175,13 +181,16 @@ def train_ppo(
     model_path = os.path.join(save_dir, "ppo_hpo_agent")
     model.save(model_path)
 
+    unwrapped_env = env.envs[0].unwrapped
+
     results = {
         "episode_rewards": callback.episode_rewards,
         "episode_accuracies": callback.episode_accuracies,
-        "best_accuracy": env.best_accuracy,
-        "best_hyperparams": env.best_hyperparams,
-        "total_real_evals": env.total_real_evals,
-        "total_surrogate_evals": env.total_surrogate_evals,
+        "episode_data": callback.episode_data,
+        "best_accuracy": unwrapped_env.best_accuracy,
+        "best_hyperparams": unwrapped_env.best_hyperparams,
+        "total_real_evals": unwrapped_env.total_real_evals,
+        "total_surrogate_evals": unwrapped_env.total_surrogate_evals,
         "model_path": model_path,
     }
 

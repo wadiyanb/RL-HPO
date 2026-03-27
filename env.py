@@ -150,6 +150,9 @@ class HyperparamEnv(gym.Env):
     # ------------------------------------------------------------------
     def reset(self, seed=None, options=None):
         super().reset(seed=seed)
+        if seed is not None:
+            self.env_seed = seed
+        self.np_random = np.random.RandomState(self.env_seed)
 
         self._step_count = 0
         self._prev_accuracy = 0.0
@@ -196,6 +199,7 @@ class HyperparamEnv(gym.Env):
                 self.surrogate.add_sample(lr, batch_size, optimizer_name, accuracy)
 
         # Reward: scaled accuracy with time penalty
+        train_time = min(train_time, 10.0)
         reward = float(accuracy * 5.0 - 0.2 * train_time)
 
         # Best-so-far tracking

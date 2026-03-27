@@ -1,0 +1,48 @@
+{
+  "rl": {
+    "best_accuracy": 0.9845833333333334,
+    "best_hps": {
+      "lr": "0.0026489936",
+      "batch_size": 32,
+      "optimizer": "adam",
+      "accuracy": 0.9845833333333334
+    },
+    "real_evals": 629,
+    "surrogate_evals": 1371
+  },
+  "baselines": [
+    {
+      "method": "Random Search",
+      "best_accuracy": 0.9825,
+      "best_hps": {
+        "lr": 0.0005047786565710604,
+        "batch_size": 32,
+        "optimizer": "rmsprop"
+      },
+      "total_time": 206.6601951122284,
+      "n_real_evals": 30
+    },
+    {
+      "method": "Grid Search",
+      "best_accuracy": 0.9758333333333333,
+      "best_hps": {
+        "lr": 0.001,
+        "batch_size": 32,
+        "optimizer": "rmsprop"
+      },
+      "total_time": 243.18296670913696,
+      "n_real_evals": 36
+    },
+    {
+      "method": "Bayesian (Optuna)",
+      "best_accuracy": 0.9804166666666667,
+      "best_hps": {
+        "lr": 0.0014311512339482582,
+        "batch_size": 128,
+        "optimizer": "adam"
+      },
+      "total_time": 196.56877207756042,
+      "n_real_evals": 30
+    }
+  ]
+}
